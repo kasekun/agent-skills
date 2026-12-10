@@ -1,0 +1,46 @@
+prefix: tw-
+skills:
+  diagramming-processes:
+    path: plugins/technical-writer/skills/diagramming-processes
+    install: true
+    depends-on: [technical-writing]
+  documenting-contracts:
+    path: plugins/technical-writer/skills/documenting-contracts
+    install: true
+    depends-on: [technical-writing]
+  documenting-legacy-codebases:
+    path: plugins/technical-writer/skills/documenting-legacy-codebases
+    install: true
+    depends-on: [technical-writing]
+  recording-decisions:
+    path: plugins/technical-writer/skills/recording-decisions
+    install: false
+    depends-on: [technical-writing]
+  reviewing-technical-prose:
+    path: plugins/technical-writer/skills/reviewing-technical-prose
+    install: true
+    depends-on: [technical-writing]
+  technical-writing:
+    path: plugins/technical-writer/skills/technical-writing
+    install: true
+    depends-on: [reviewing-technical-prose]
+  writing-changelogs:
+    path: plugins/technical-writer/skills/writing-changelogs
+    install: true
+    depends-on: [technical-writing]
+  writing-design-docs:
+    path: plugins/technical-writer/skills/writing-design-docs
+    install: true
+    depends-on: [technical-writing]
+  writing-issues:
+    path: plugins/technical-writer/skills/writing-issues
+    install: true
+    depends-on: [technical-writing]
+  writing-postmortems:
+    path: plugins/technical-writer/skills/writing-postmortems
+    install: false
+    depends-on: [technical-writing]
+  writing-runbooks:
+    path: plugins/technical-writer/skills/writing-runbooks
+    install: true
+    depends-on: [technical-writing]

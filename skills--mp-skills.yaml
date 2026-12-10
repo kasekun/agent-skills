@@ -1,0 +1,129 @@
+prefix: mp-
+skills:
+  ask-matt:
+    path: skills/engineering/ask-matt
+    install: false
+  chief-of-staff:
+    path: skills/in-progress/chief-of-staff
+    install: false
+  claude-handoff:
+    path: skills/in-progress/claude-handoff
+    install: false
+  code-review:
+    path: skills/engineering/code-review
+    install: true
+  codebase-design:
+    path: skills/engineering/codebase-design
+    install: true
+  diagnosing-bugs:
+    path: skills/engineering/diagnosing-bugs
+    install: true
+  domain-modeling:
+    path: skills/engineering/domain-modeling
+    install: true
+  git-guardrails-claude-code:
+    path: skills/misc/git-guardrails-claude-code
+    install: false
+  grill-me:
+    path: skills/productivity/grill-me
+    install: true
+    depends-on: [grilling]
+  grill-with-docs:
+    path: skills/engineering/grill-with-docs
+    install: true
+    depends-on: [domain-modeling, grilling]
+  grilling:
+    path: skills/productivity/grilling
+    install: true
+  handoff:
+    path: skills/productivity/handoff
+    install: true
+  implement:
+    path: skills/engineering/implement
+    install: true
+    depends-on: [code-review, tdd]
+  implement-spec:
+    path: skills/engineering/implement-spec
+    install: true
+    depends-on: [code-review, tdd]
+  improve-codebase-architecture:
+    path: skills/engineering/improve-codebase-architecture
+    install: true
+    depends-on: [codebase-design, domain-modeling, grilling]
+  loop-me:
+    path: skills/in-progress/loop-me
+    install: false
+  migrate-to-shoehorn:
+    path: skills/misc/migrate-to-shoehorn
+    install: false
+  pr:
+    path: skills/engineering/pr
+    install: true
+  prototype:
+    path: skills/engineering/prototype
+    install: true
+  research:
+    path: skills/engineering/research
+    install: true
+  retro:
+    path: skills/engineering/retro
+    install: true
+    depends-on: [writing-for-agents]
+  scaffold-exercises:
+    path: skills/misc/scaffold-exercises
+    install: false
+  setup-matt-pocock-skills:
+    path: skills/engineering/setup-matt-pocock-skills
+    install: true
+  setup-pre-commit:
+    path: skills/misc/setup-pre-commit
+    install: true
+  setup-ts-deep-modules:
+    path: skills/in-progress/setup-ts-deep-modules
+    install: false
+    depends-on: [codebase-design]
+  software-factory:
+    path: skills/in-progress/software-factory
+    install: false
+  tdd:
+    path: skills/engineering/tdd
+    install: true
+    depends-on: [codebase-design]
+  teach:
+    path: skills/productivity/teach
+    install: true
+  to-questionnaire:
+    path: skills/productivity/to-questionnaire
+    install: true
+  to-spec:
+    path: skills/engineering/to-spec
+    install: true
+  to-tickets:
+    path: skills/engineering/to-tickets
+    install: true
+  triage:
+    path: skills/engineering/triage
+    install: false
+    depends-on: [domain-modeling, grilling]
+  wait-what:
+    path: skills/productivity/wait-what
+    install: true
+  wayfinder:
+    path: skills/engineering/wayfinder
+    install: true
+    depends-on: [domain-modeling, grilling, prototype, research]
+  wizard:
+    path: skills/engineering/wizard
+    install: false
+  writing-beats:
+    path: skills/in-progress/writing-beats
+    install: true
+  writing-for-agents:
+    path: skills/productivity/writing-for-agents
+    install: true
+  writing-fragments:
+    path: skills/in-progress/writing-fragments
+    install: true
+  writing-shape:
+    path: skills/in-progress/writing-shape
+    install: true

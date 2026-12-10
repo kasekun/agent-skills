@@ -1,0 +1,23 @@
+prefix: ""
+skills:
+  ponytail:
+    path: skills/ponytail
+    install: true
+    # The hooks this installs run node from providers/ponytail, so node must be on Cursor's PATH.
+    run: [node, scripts/cursor-hooks.js, install]
+    undo: [node, scripts/cursor-hooks.js, uninstall]
+  ponytail-audit:
+    path: skills/ponytail-audit
+    install: true
+  ponytail-debt:
+    path: skills/ponytail-debt
+    install: false
+  ponytail-gain:
+    path: skills/ponytail-gain
+    install: false
+  ponytail-help:
+    path: skills/ponytail-help
+    install: false
+  ponytail-review:
+    path: skills/ponytail-review
+    install: true

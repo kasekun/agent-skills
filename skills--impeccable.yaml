@@ -1,0 +1,11 @@
+prefix: ""
+skills:
+  impeccable:
+    install: true
+    # Impeccable commits a separate build per tool. Its Cursor hook in ~/.cursor/hooks.json
+    # runs ~/.cursor/skills/impeccable/scripts/impeccable, so the Cursor build goes there.
+    links:
+      - {from: .cursor/skills/impeccable, to: ~/.cursor/skills/impeccable}
+      - {from: .claude/skills/impeccable, to: ~/.claude/skills/impeccable}
+      - {from: .cursor/agents/*.md, to: ~/.cursor/agents/}
+      - {from: .claude/agents/*.md, to: ~/.claude/agents/}

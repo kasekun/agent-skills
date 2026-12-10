@@ -1,0 +1,80 @@
+{
+  "impeccable": {},
+  "mp-skills": {
+    "grill-me": [
+      "grilling"
+    ],
+    "grill-with-docs": [
+      "domain-modeling",
+      "grilling"
+    ],
+    "implement": [
+      "code-review",
+      "tdd"
+    ],
+    "implement-spec": [
+      "code-review",
+      "tdd"
+    ],
+    "improve-codebase-architecture": [
+      "codebase-design",
+      "domain-modeling",
+      "grilling"
+    ],
+    "retro": [
+      "writing-for-agents"
+    ],
+    "setup-ts-deep-modules": [
+      "codebase-design"
+    ],
+    "tdd": [
+      "codebase-design"
+    ],
+    "triage": [
+      "domain-modeling",
+      "grilling"
+    ],
+    "wayfinder": [
+      "domain-modeling",
+      "grilling",
+      "prototype",
+      "research"
+    ]
+  },
+  "ponytail": {},
+  "technical-writer": {
+    "diagramming-processes": [
+      "technical-writing"
+    ],
+    "documenting-contracts": [
+      "technical-writing"
+    ],
+    "documenting-legacy-codebases": [
+      "technical-writing"
+    ],
+    "recording-decisions": [
+      "technical-writing"
+    ],
+    "reviewing-technical-prose": [
+      "technical-writing"
+    ],
+    "technical-writing": [
+      "reviewing-technical-prose"
+    ],
+    "writing-changelogs": [
+      "technical-writing"
+    ],
+    "writing-design-docs": [
+      "technical-writing"
+    ],
+    "writing-issues": [
+      "technical-writing"
+    ],
+    "writing-postmortems": [
+      "technical-writing"
+    ],
+    "writing-runbooks": [
+      "technical-writing"
+    ]
+  }
+}
