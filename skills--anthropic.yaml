@@ -1,0 +1,62 @@
+prefix: "ant-"
+skills:
+  academy-guide:
+    path: skills/academy-guide
+    install: false
+  algorithmic-art:
+    path: skills/algorithmic-art
+    install: false
+  brand-guidelines:
+    path: skills/brand-guidelines
+    install: false
+  canvas-design:
+    path: skills/canvas-design
+    install: false
+  claude-api:
+    path: skills/claude-api
+    install: false
+  discernment-nudge:
+    path: skills/discernment-nudge
+    install: false
+  doc-coauthoring:
+    path: skills/doc-coauthoring
+    install: false
+  docx:
+    path: skills/docx
+    install: false
+  frontend-design:
+    path: skills/frontend-design
+    install: false
+  internal-comms:
+    path: skills/internal-comms
+    install: false
+  mcp-builder:
+    path: skills/mcp-builder
+    install: true
+  pdf:
+    path: skills/pdf
+    install: false
+  pptx:
+    path: skills/pptx
+    install: false
+  skill-creator:
+    path: skills/skill-creator
+    install: false
+  slack-gif-creator:
+    path: skills/slack-gif-creator
+    install: false
+  template:
+    path: template
+    install: false
+  theme-factory:
+    path: skills/theme-factory
+    install: false
+  web-artifacts-builder:
+    path: skills/web-artifacts-builder
+    install: false
+  webapp-testing:
+    path: skills/webapp-testing
+    install: false
+  xlsx:
+    path: skills/xlsx
+    install: false

@@ -127,3 +127,6 @@ skills:
   writing-shape:
     path: skills/in-progress/writing-shape
     install: true
+  perfect-docs:
+    path: skills/in-progress/perfect-docs
+    install: false

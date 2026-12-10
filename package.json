@@ -7,6 +7,7 @@
   },
   "scripts": {
     "skills": "node scripts/skills.mjs",
+    "add-provider": "bash scripts/add-provider.sh",
     "test": "node --test test/*.test.mjs",
     "typecheck": "tsc"
   },

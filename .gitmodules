@@ -1,0 +1,15 @@
+[submodule "impeccable"]
+	path = providers/impeccable
+	url = https://github.com/pbakaus/impeccable.git
+[submodule "mp-skills"]
+	path = providers/mp-skills
+	url = https://github.com/mattpocock/skills.git
+[submodule "ponytail"]
+	path = providers/ponytail
+	url = https://github.com/DietrichGebert/ponytail.git
+[submodule "technical-writer"]
+	path = providers/technical-writer
+	url = https://github.com/riekelt/technical-writer.git
+[submodule "providers/anthropic"]
+	path = providers/anthropic
+	url = https://github.com/anthropics/skills
