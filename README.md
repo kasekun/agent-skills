@@ -5,9 +5,26 @@ Installs agent skills from several upstream repos into `~/.agents/skills` (and w
 ```
 providers/<name>/        git submodules, pinned
 skills--<name>.yaml      what to install from each provider (you edit these)
-skills.lock.json         the sibling skills each skill was last seen loading (generated, commit it)
+skills.lock.json         the sibling skills each skill loads (generated, commit it). Not a list of what's installed.
 scripts/skills.mjs       the tool
+scripts/add-provider.sh  adds a provider submodule, then syncs
 ```
+
+Needs `git` and Node.js 20.12 or newer.
+
+## Set up on a new machine
+
+```sh
+git clone --recurse-submodules <this repo's URL>
+cd agent-skills
+npm install
+npm run skills                 # dry run: check the plan and any problems
+npm run skills -- --apply      # make the changes in ~
+```
+
+`--recurse-submodules` matters: the providers are pinned git submodules, and without it `providers/` is empty and the plan has nothing to link. If you cloned without it, run `git submodule update --init --recursive`.
+
+Skills that aren't listed in any allow-list here (for example, skills installed with `npx skills` from `docs.stripe.com`) aren't in this repo, so a fresh clone won't bring them. Reinstall them separately.
 
 ## Use
 
@@ -21,7 +38,13 @@ npm run skills -- update mp-skills   # the same, for one provider
 
 Nothing in `~` changes without `--apply`. The allow-lists and lock file are always brought up to date, since they're in git and you review them with `git diff`.
 
-Add a provider with `git submodule add <url> providers/<name>`, then run `npm run skills`. It writes `skills--<name>.yaml` with every skill switched off.
+Add a provider with `npm run add-provider -- <git-url> [name]`. It runs `git submodule add` into `providers/<name>` (the name defaults to the last part of the URL), then `npm run skills`, which writes `skills--<name>.yaml` with every skill switched off.
+
+`update` moves the submodules to the latest upstream commits, so run it on one machine, commit the new pins, and pull them everywhere else.
+
+Installed skills are the ones with `install: true` in an allow-list, and the symlinks the tool creates in `~`. The lock file doesn't record them.
+
+The ponytail skill's `run` step writes hooks into `~/.cursor/hooks.json` with `node`, so Cursor needs `node` on its PATH. Start a new Cursor chat after it runs.
 
 ## Allow-lists
 
